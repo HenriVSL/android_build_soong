@@ -221,6 +221,9 @@ vendor.infinity.*
 lineageos\.platform
 org\.lineageos\.platform\.internal
 
+# LMODroid adds
+com\.libremobileos\..*
+
 # MTK adds
 com\.mediatek
 com\.mediatek\..*
